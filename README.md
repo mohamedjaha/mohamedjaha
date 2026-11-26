@@ -1,4 +1,4 @@
-# Hi, I'm Mohamed 👋
+# Hi, I'm Mohamed 
 
 **Software Engineering Student | Backend & AI/ML**
 
